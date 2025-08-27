@@ -39,13 +39,13 @@ API
 1. клонировать репозиторий
 
 ```sh
-git clone git@github.com:denis82/test29.git
+git clone git@github.com:denis82/test-29.git
 ```
 
 2. перейти в корень
 
 ```sh
-cd accent-test/
+cd test-29/
 ```
 
 3. Переименовать конфиг файл
